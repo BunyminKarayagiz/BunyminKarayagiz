@@ -6,7 +6,7 @@
 
 ### Full-Stack Developer & ERP / SQL Server Specialist
 
-- 🔭 I'm currently working on **V3Yanimda (Node.js & MSSQL powered mobile backend for Nebim V3 ERP), custom T-SQL reporting & database optimization, and full-stack React web applications**
+- 🔭 I'm currently working on **V3Yanimda (Node.js & MSSQL powered mobile backend for Nebim V3 ERP), AileGarajı, custom T-SQL reporting & database optimization, and full-stack React web applications**
 
 - 🌱 I'm currently learning **High-concurrency SQL Server performance tuning, scalable backend architectures with ASP.NET Core & Node.js, and advanced web automation**
 
@@ -20,6 +20,7 @@
 
 <h3 align="left">Featured Projects:</h3>
 
+- **[AileGarajı](https://github.com/BunyminKarayagiz):** Community and vehicle/garage project built to organize shared garage workflows and practical user tools.
 - **[V3Yanimda](https://github.com/BunyminKarayagiz):** Node.js & MSSQL backend service built to bring Nebim V3 ERP data and operational workflows to mobile clients.
 - **[SoccerBall](https://github.com/BunyminKarayagiz):** Full-stack live football tracking web app built with React, Tailwind CSS, and Firebase Firestore featuring live scores, standings, and user favorites.
 - **[Movies Watchlist](https://github.com/BunyminKarayagiz):** Movie discovery and personal watchlist platform powered by React, TMDB API, YouTube trailers, and Firebase Auth/Firestore.
@@ -73,7 +74,7 @@
 </p>
 
 <p>
-   <img align="center" src="https://github-readme-stats.vercel.app/api?username=BunyminKarayagiz&show_icons=true&locale=en&theme=tokyonight&hide_border=true&border_radius=4" alt="GitHub Stats" />
+  &nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=BunyminKarayagiz&show_icons=true&locale=en&theme=tokyonight&hide_border=true&border_radius=4" alt="GitHub Stats" />
 </p>
 
 <p>
